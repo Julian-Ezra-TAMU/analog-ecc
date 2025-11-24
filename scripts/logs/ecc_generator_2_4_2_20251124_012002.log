@@ -1,0 +1,3 @@
+=== ECC Generator initialized with parameters ===
+input_dimension=2, encoded_length=4, error_correction=2, num_retained=2, num_initial=2, num_iterations=1, iterations_per_run=2, mutation_scale=0.1, integer_range=2
+==================================================

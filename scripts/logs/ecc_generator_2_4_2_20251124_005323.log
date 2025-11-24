@@ -1,0 +1,310 @@
+=== ECC Generator initialized with parameters ===
+input_dimension=2, encoded_length=4, error_correction=2, num_retained=2, num_initial=2, num_iterations=1, iterations_per_run=2, mutation_scale=0.1, integer_range=2
+==================================================
+Max height for G: 3.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -2.]]
+Starting with new random matrix
+Max height for G: 3.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -2.]]
+Initial m-height: 3.0
+Initial matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -2.]]
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -3.]]
+Iteration 0: Current m-height: 5.0, Best: 3.0, Temp: 2.7000
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -3.]]
+Max height for G: 8.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  1. -3.]]
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -3.]]
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -3.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -4.]]
+Max height for G: 11.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  1. -4.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -4.]]
+Max height for G: 11.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  1. -4.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -4.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -4.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -4.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -4.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -4.]]
+Max height for G: 9.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -5.]]
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -3.]]
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  1. -1.]
+ [ 0.  1.  1. -3.]]
+Max height for G: 8.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  1. -3.]]
+Max height for G: 8.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  1. -3.]]
+Max height for G: 8.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  1. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 5.000000000000001
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  3. -2.]]
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 4.0
+Generator matrix:
+[[ 1.  0.  2. -1.]
+ [ 0.  1.  2. -2.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  2. -2.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  3. -2.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  4. -2.]]
+Max height for G: 8.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  4. -3.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  4. -2.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  4. -2.]]
+Max height for G: 8.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  5. -2.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  3. -2.]]
+Max height for G: 9.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 9.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 12.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  3. -4.]]
+Max height for G: 12.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  3. -4.]]
+Checkpoint saved at iteration 50
+Max height for G: 9.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 9.0
+Generator matrix:
+[[ 1.  0.  3. -1.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -3.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -3.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 9.0
+Generator matrix:
+[[ 1.  0.  3. -3.]
+ [ 0.  1.  1. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  4. -3.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -3.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 5.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  4. -2.]
+ [ 0.  1.  2. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  3. -3.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  4. -3.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  3. -4.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  3. -4.]]
+Max height for G: 7.0
+Generator matrix:
+[[ 1.  0.  4. -2.]
+ [ 0.  1.  3. -4.]]
+Max height for G: 8.0
+Generator matrix:
+[[ 1.  0.  4. -2.]
+ [ 0.  1.  2. -4.]]
+Max height for G: 18.0
+Generator matrix:
+[[ 1.  0.  4. -2.]
+ [ 0.  1.  1. -4.]]
+Max height for G: 18.0
+Generator matrix:
+[[ 1.  0.  4. -1.]
+ [ 0.  1.  2. -4.]]
+Max height for G: 8.0
+Generator matrix:
+[[ 1.  0.  4. -2.]
+ [ 0.  1.  2. -4.]]
+Max height for G: 8.0
+Generator matrix:
+[[ 1.  0.  4. -2.]
+ [ 0.  1.  2. -4.]]
+Max height for G: 18.0
+Generator matrix:
+[[ 1.  0.  4. -2.]
+ [ 0.  1.  1. -4.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  2. -4.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  2. -4.]]
+Max height for G: 6.0
+Generator matrix:
+[[ 1.  0.  3. -2.]
+ [ 0.  1.  2. -4.]]
