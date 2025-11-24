@@ -15,30 +15,31 @@ The system searches matrices of the form:
 with the goal of minimizing the m-height.
 
 
-## 🔧 Features
+## Features
 
-### ✔ LP-based m-height computation  
+### LP-based m-height computation  
 Implements full tuple enumeration (a, b, X, ψ) and linear programming.
 
-### ✔ Genetic Algorithm search  
+### Genetic Algorithm search  
 Mutation, crossover, and elitism to evolve better analog ECC matrices.
 
-### ✔ Simulated Annealing  
+### Simulated Annealing  
 Temperature-based search for local and global improvements.
 
-### ✔ Checkpointing system  
+### Checkpointing system  
 Stores:
 - generator parameters  
 - matrices  
 - RNG state  
 - iteration numbers  
 
-### ✔ Tools for exporting results  
+### Tools for exporting results  
 Includes scripts to convert pickle outputs into readable `.txt` or `.csv`.
 
 
-## Repository Structure
+## 📁 Repository Structure
 
+```
 analog-ecc/
 ├── src/
 │   └── analog_ecc_mheight/
@@ -52,12 +53,14 @@ analog-ecc/
 │   ├── export_mheight_text.py        # text dump (matrix + m-height)
 │   └── extract_mheights.py           # csv dump
 │
-├── generated_codes/                  # recommended storage for all outputs
+├── generated_codes/                  # recommended storage for results
 │   ├── matrices.pkl
 │   ├── m_heights.pkl
 │   └── …
 │
 └── README.md
+```
+
 
 
 ## Getting Started
@@ -70,7 +73,7 @@ analog-ecc/
 python scripts/test_repo.py
 
 
-## 🔍 Genetic Algorithm Example
+## Genetic Algorithm Example
 
 from analog_ecc_mheight.generator import AnalogECCGenerator
 
